@@ -1,0 +1,16 @@
+# Deal Drop
+
+> Deal Drop is a daily tech-deal site. Every day it posts one verified tech deal — gaming gear, PC hardware, smart home, and appliances — with the price checked against its Amazon price history before it goes live. Prices are verified on the day of posting and can change; readers should always check the live price on Amazon.
+
+## Pages
+
+- [Deal Drop home page](https://dailydealdrop.netlify.app/): Today's verified tech deals, updated daily.
+- [Best Tech Gifts Under $100 (2026)](https://dailydealdrop.netlify.app/best-tech-gifts-under-100.html): Tech gifts under $100 for Christmas 2026 — earbuds, smart home, keyboards and more, all verified on sale.
+- [Best Tech Gifts Under $200 (2026)](https://dailydealdrop.netlify.app/best-tech-gifts-under-200.html): Tech gifts under $200 for Christmas 2026 — headphones, smartwatches, phones and smart home, all verified on sale.
+- [Best Headphones to Give as a Gift (2026)](https://dailydealdrop.netlify.app/best-headphones-gift.html): Headphones to give as a gift — over-ear, earbuds and gaming headsets for every listener, all verified on sale.
+- [Best Gifts for Gamers (2026)](https://dailydealdrop.netlify.app/best-gifts-for-gamers.html): Gifts for gamers — headsets, controllers, monitors and gaming laptops, all verified on sale.
+
+## Notes
+
+- All prices on Deal Drop were verified on December 6, 2026 and can change; check the live price on Amazon before buying.
+- Deal Drop is an Amazon Associates participant and may earn a commission from qualifying purchases.
