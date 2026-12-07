@@ -14,3 +14,94 @@
 
 - All prices on Deal Drop were verified on December 6, 2026 and can change; check the live price on Amazon before buying.
 - Deal Drop is an Amazon Associates participant and may earn a commission from qualifying purchases.
+
+## Deal pages
+
+Every deal Deal Drop has published has its own page under /deals/, with the verified price, the original commentary, and price history. Prices were verified on each page's publish date and can change.
+
+- [Samsung 34" ViewFinity S5 (S55GH) Ultrawide — $246.99](https://dailydealdrop.netlify.app/deals/samsung-viewfinity-s5-34.html): Gaming deal published 2026-11-19.
+- [ASUS ROG Swift 32" 4K OLED Gaming Monitor — $799.00](https://dailydealdrop.netlify.app/deals/asus-rog-swift-pg32ucdp.html): Gaming deal published 2026-11-19.
+- [Apple Studio Display (2026) 27" 5K Retina, — $1,399.00](https://dailydealdrop.netlify.app/deals/apple-studio-display-2026.html): PC deal published 2026-11-19.
+- [Beats 360 Wireless Over-Ear Headphones – — $249.00](https://dailydealdrop.netlify.app/deals/beats-360.html): PC deal published 2026-11-20.
+- [Samsung 27" Odyssey OLED G5 (G50SF) QD-OLED — $319.99](https://dailydealdrop.netlify.app/deals/samsung-odyssey-oled-g5-g50sf.html): Gaming deal published 2026-11-20.
+- [Intel Core i7-14700KF Desktop Processor — $249.99](https://dailydealdrop.netlify.app/deals/intel-core-i7-14700kf.html): PC deal published 2026-11-20.
+- [ASUS ROG Strix OLED 27" 1440P Gaming Monitor — $399.99](https://dailydealdrop.netlify.app/deals/asus-rog-strix-oled-xg27aqwmg.html): Gaming deal published 2026-11-20.
+- [Alienware AW2725DF 27" QD-OLED 360Hz Gaming — $379.00](https://dailydealdrop.netlify.app/deals/alienware-aw2725df.html): Gaming deal published 2026-11-20.
+- [Amazon Echo Time (all-new) Customizable — $99.99](https://dailydealdrop.netlify.app/deals/amazon-echo-time.html): Smart Home deal published 2026-11-21.
+- [Roborock Saros 20 Robot Vacuum and Mop Drops — $989.99](https://dailydealdrop.netlify.app/deals/roborock-saros-20.html): Appliances deal published 2026-11-21.
+- [Apple Watch SE 3 [GPS 40mm] Smartwatch with — $199.00](https://dailydealdrop.netlify.app/deals/apple-watch-se-3.html): PC deal published 2026-11-21.
+- [Samsung 49" Odyssey OLED (G93SC) QD-OLED — $854.98](https://dailydealdrop.netlify.app/deals/samsung-odyssey-oled-g93sc.html): Gaming deal published 2026-11-22.
+- [Beats Studio Pro Premium Wireless Over-Ear — $139.95](https://dailydealdrop.netlify.app/deals/beats-studio-pro.html): PC deal published 2026-11-22.
+- [Samsung Galaxy S26 FE 128GB Unlocked — $499.99](https://dailydealdrop.netlify.app/deals/samsung-galaxy-s26-fe.html): PC deal published 2026-11-22.
+- [Amazon Echo Studio with Home Camera — $179.99](https://dailydealdrop.netlify.app/deals/amazon-echo-studio-home-camera.html): Smart Home deal published 2026-11-22.
+- [Sonos Arc Ultra Soundbar with Dolby Atmos — $849.00](https://dailydealdrop.netlify.app/deals/sonos-arc-ultra.html): Smart Home deal published 2026-11-23.
+- [Technivorm Moccamaster KBGV Select 10-Cup — $247.95](https://dailydealdrop.netlify.app/deals/technivorm-moccamaster-kbgv-select.html): Appliances deal published 2026-11-23.
+- [DREAME Aqua10 Ultra Roller Robot Vacuum and — $499.99](https://dailydealdrop.netlify.app/deals/dreame-aqua10-ultra-roller.html): Appliances deal published 2026-11-23.
+- [Samsung Galaxy Book6 14" Laptop with Intel — $599.99](https://dailydealdrop.netlify.app/deals/samsung-galaxy-book6-14.html): PC deal published 2026-11-23.
+- [HyperX Cloud III S Wireless Gaming Headset — $99.69](https://dailydealdrop.netlify.app/deals/hyperx-cloud-iii-s-wireless.html): Gaming deal published 2026-11-24.
+- [DJI Osmo Pocket 3 Vlogging Camera — $373.00](https://dailydealdrop.netlify.app/deals/dji-osmo-pocket-3.html): Gaming deal published 2026-11-24.
+- [Amazon Echo Dot Max (newest model) Alexa — $49.99](https://dailydealdrop.netlify.app/deals/amazon-echo-dot-max.html): Smart Home deal published 2026-11-24.
+- [Bose QuietComfort Ultra Bluetooth Headphones — $369.00](https://dailydealdrop.netlify.app/deals/bose-quietcomfort-ultra-headphones-2nd-gen.html): PC deal published 2026-11-24.
+- [Samsung Galaxy Buds 4 Pro (2026) AI True — $169.99](https://dailydealdrop.netlify.app/deals/samsung-galaxy-buds-4-pro.html): PC deal published 2026-11-24.
+- [Samsung Galaxy Watch 8 (2025) 40mm — $199.99](https://dailydealdrop.netlify.app/deals/samsung-galaxy-watch-8.html): PC deal published 2026-11-25.
+- [Motorola Moto G Stylus 2025 (256GB, Unlocked) — $199.99](https://dailydealdrop.netlify.app/deals/motorola-moto-g-stylus-2025.html): PC deal published 2026-11-25.
+- [Dyson V9 Motorbar Cordless Vacuum — $269.95](https://dailydealdrop.netlify.app/deals/dyson-v9-motorbar.html): Appliances deal published 2026-11-25.
+- [CyberPowerPC Gamer Xtreme RTX 5060 Ti Gaming — $1,299.99](https://dailydealdrop.netlify.app/deals/cyberpowerpc-gamer-xtreme-rtx-5060-ti.html): Gaming deal published 2026-11-25.
+- [Meta Ray-Ban Gen 2 Wayfarer AI Glasses — $284.00](https://dailydealdrop.netlify.app/deals/meta-ray-ban-gen-2-wayfarer.html): PC deal published 2026-11-25.
+- [Roborock Qrevo Edge 3 Pro Robot Vacuum and — $849.99](https://dailydealdrop.netlify.app/deals/roborock-qrevo-edge-3-pro.html): Appliances deal published 2026-11-26.
+- [Acer Nitro 27" 4K 160Hz Gaming Monitor — $208.99](https://dailydealdrop.netlify.app/deals/acer-nitro-vg270k-v4.html): Gaming deal published 2026-11-26.
+- [AOC AGON Pro AG276QZD2 27" QHD QD-OLED — $297.49](https://dailydealdrop.netlify.app/deals/aoc-agon-pro-ag276qzd2.html): Gaming deal published 2026-11-26.
+- [ECOVACS Goat O1000 RTK Care Robot Lawn Mower — $630.00](https://dailydealdrop.netlify.app/deals/ecovacs-goat-o1000-rtk-care.html): Smart Home deal published 2026-11-26.
+- [Acer Predator X27U 26.5" WQHD QD-OLED 240Hz — $269.99](https://dailydealdrop.netlify.app/deals/acer-predator-x27u.html): Gaming deal published 2026-11-26.
+- [Alienware AW3426DW 34" QD-OLED Ultrawide — $649.99](https://dailydealdrop.netlify.app/deals/alienware-aw3426dw.html): Gaming deal published 2026-11-26.
+- [eufy Security SoloCam E42 4K Solar Security — $99.99](https://dailydealdrop.netlify.app/deals/eufy-solocam-e42.html): Smart Home deal published 2026-11-27.
+- [WD 20TB Elements Desktop External Hard Drive — $549.99](https://dailydealdrop.netlify.app/deals/wd-20tb-elements-desktop.html): PC deal published 2026-11-27.
+- [AMD Ryzen 7 9700X 8-Core, 16-Thread Unlocked — $254.50](https://dailydealdrop.netlify.app/deals/amd-ryzen-7-9700x.html): PC deal published 2026-11-27.
+- [Hisense 75" U6 Pro Series Mini-LED ULED 4K — $699.99](https://dailydealdrop.netlify.app/deals/hisense-75-u6-pro.html): Gaming deal published 2026-11-27.
+- [Amazon Kindle Scribe Colorsoft 64GB — $479.99](https://dailydealdrop.netlify.app/deals/kindle-scribe-colorsoft-64gb.html): PC deal published 2026-11-27.
+- [ASUS ROG Swift PG32UCDMR 32" 4K QD-OLED — $899.00](https://dailydealdrop.netlify.app/deals/asus-rog-swift-pg32ucdmr.html): Gaming deal published 2026-11-27.
+- [LG 77-Inch OLED evo C6 4K Smart TV — $1,899.99](https://dailydealdrop.netlify.app/deals/lg-oled-evo-c6-77.html): Gaming deal published 2026-11-27.
+- [Acer Predator X32 X 31.5" Curved 4K QD-OLED — $649.99](https://dailydealdrop.netlify.app/deals/acer-predator-x32-x.html): Gaming deal published 2026-11-27.
+- [Samsung SSD 9100 PRO 2TB — $349.99](https://dailydealdrop.netlify.app/deals/samsung-ssd-9100-pro-2tb.html): PC deal published 2026-11-27.
+- [Anker Prime TB5 Dock — $309.99](https://dailydealdrop.netlify.app/deals/anker-prime-tb5-dock.html): PC deal published 2026-11-27.
+- [Samsung 32" Odyssey G55C QHD Curved Gaming — $245.00](https://dailydealdrop.netlify.app/deals/samsung-odyssey-g55c-32.html): Gaming deal published 2026-11-27.
+- [UGREEN NASync DXP2800 GT 2-Bay NAS (Diskless) — $349.99](https://dailydealdrop.netlify.app/deals/ugreen-nasync-dxp2800-gt.html): PC deal published 2026-11-27.
+- [Samsung T9 Portable SSD 2TB — $349.99](https://dailydealdrop.netlify.app/deals/samsung-t9-portable-ssd-2tb.html): PC deal published 2026-11-27.
+- [Dell 27 Plus 4K Monitor (S2725QS) — $217.99](https://dailydealdrop.netlify.app/deals/dell-27-plus-4k-s2725qs.html): PC deal published 2026-11-27.
+- [CyberPowerPC Gamer Xtreme (RTX 5070) — $1,999.99](https://dailydealdrop.netlify.app/deals/cyberpowerpc-gamer-xtreme-rtx-5070.html): Gaming deal published 2026-11-28.
+- [Hisense 75" E7 Mini-LED 4K TV — $629.99](https://dailydealdrop.netlify.app/deals/hisense-75-e7.html): Gaming deal published 2026-11-28.
+- [Hisense 85" U7 Mini-LED TV — $1,497.99](https://dailydealdrop.netlify.app/deals/hisense-85-u7.html): Gaming deal published 2026-11-28.
+- [iRobot Roomba Plus 415X Combo Robot Vacuum & — $379.99](https://dailydealdrop.netlify.app/deals/irobot-roomba-plus-415x-combo.html): Appliances deal published 2026-11-28.
+- [Samsung 32" OLED M9 (M90SF) Smart Monitor — $1,179.99](https://dailydealdrop.netlify.app/deals/samsung-oled-m9-m90sf.html): PC deal published 2026-11-28.
+- [SteelSeries Arctis Nova 5 Wireless Gaming — $99.99](https://dailydealdrop.netlify.app/deals/steelseries-arctis-nova-5.html): Gaming deal published 2026-11-29.
+- [Ninja Foodi 10 Qt DualZone Smart XL 6-in-1 — $149.99](https://dailydealdrop.netlify.app/deals/ninja-foodi-dz550.html): Appliances deal published 2026-11-29.
+- [Sonos Ace Noise Cancelling Bluetooth — $229](https://dailydealdrop.netlify.app/deals/sonos-ace-headphones.html): PC deal published 2026-11-29.
+- [TCL 65" QM64L Mini-LED TV — $499.99](https://dailydealdrop.netlify.app/deals/tcl-65-qm64l.html): Gaming deal published 2026-11-29.
+- [Acer Nitro V 16 Gaming Laptop, Intel Core 5 — $999.99](https://dailydealdrop.netlify.app/deals/acer-nitro-v-16-rtx-5050.html): Gaming deal published 2026-11-30.
+- [Anker SOLIX S2000 Portable Power Station, — $749](https://dailydealdrop.netlify.app/deals/anker-solix-s2000-power-station.html): Appliances deal published 2026-11-30.
+- [Apple 2026 MacBook Pro 14-inch, M6 chip, — $1,949](https://dailydealdrop.netlify.app/deals/apple-macbook-pro-14-m6-24gb-1tb.html): PC deal published 2026-11-30.
+- [Samsung 27" Odyssey OLED G6 (G60SF) QHD — $599.99](https://dailydealdrop.netlify.app/deals/samsung-odyssey-oled-g6-g60sf.html): Gaming deal published 2026-11-30.
+- [Garmin Forerunner 265 Running Smartwatch, — $299.99](https://dailydealdrop.netlify.app/deals/garmin-forerunner-265.html): PC deal published 2026-11-30.
+- [Garmin fenix 8 AMOLED Sapphire Smartwatch, — $749.99](https://dailydealdrop.netlify.app/deals/garmin-fenix-8-amoled-sapphire-47mm.html): PC deal published 2026-12-01.
+- [Breville Bambino Plus Espresso Machine — $399.95](https://dailydealdrop.netlify.app/deals/breville-bambino-plus-espresso.html): Appliances deal published 2026-12-01.
+- [Bose Smart Ultra Soundbar, Dolby Atmos, — $599](https://dailydealdrop.netlify.app/deals/bose-smart-ultra-soundbar.html): Gaming deal published 2026-12-01.
+- [Alienware 34 240Hz QD-OLED Curved Gaming — $559.99](https://dailydealdrop.netlify.app/deals/alienware-aw3425dw-qd-oled-ultrawide.html): Gaming deal published 2026-12-02.
+- [Apple iPad mini (A20 Pro) 128GB Wi-Fi — — $599.00](https://dailydealdrop.netlify.app/deals/apple-ipad-mini-a20-pro-128gb-midnight.html): PC deal published 2026-12-02.
+- [BISSELL Little Green Multi-Purpose Portable — $84.99](https://dailydealdrop.netlify.app/deals/bissell-little-green-1400b.html): Appliances deal published 2026-12-02.
+- [Apple 2026 MacBook Air 13-inch Laptop with — $1,399.99](https://dailydealdrop.netlify.app/deals/apple-macbook-air-13-m5-24gb-1tb.html): PC deal published 2026-12-02.
+- [Beats Powerbeats Pro 2 Wireless Earbuds, — $179.95](https://dailydealdrop.netlify.app/deals/beats-powerbeats-pro-2.html): PC deal published 2026-12-02.
+- [LG 48" OLED evo AI C6 4K Smart TV — $869.98](https://dailydealdrop.netlify.app/deals/lg-oled-evo-c6-48-inch.html): Gaming deal published 2026-12-03.
+- [Apple iPad Pro 13-inch (M5), 256GB, Wi-Fi, — $1,149.00](https://dailydealdrop.netlify.app/deals/apple-ipad-pro-13-m5-256gb.html): PC deal published 2026-12-03.
+- [Sony 55" BRAVIA XR8B OLED TV (K-55XR8B) — $1,098.00](https://dailydealdrop.netlify.app/deals/sony-bravia-xr8b-oled-55.html): Gaming deal published 2026-12-03.
+- [Apple 2026 MacBook Pro 16.3" PROLED XDR — $3,799.00](https://dailydealdrop.netlify.app/deals/apple-macbook-pro-16-proled-m5-max.html): PC deal published 2026-12-03.
+- [Apple 2026 MacBook Pro 16.3" PROLED XDR — $3,099.00](https://dailydealdrop.netlify.app/deals/apple-macbook-pro-16-proled-m5-pro.html): PC deal published 2026-12-03.
+- [iRobot Roomba Max 705X Combo — $699.99](https://dailydealdrop.netlify.app/deals/irobot-roomba-max-705x-combo.html): Smart Home deal published 2026-12-04.
+- [Apple iMac 24" (M6) — $1,349.00](https://dailydealdrop.netlify.app/deals/apple-imac-24-m6.html): PC deal published 2026-12-04.
+- [Apple AirPods 5 — $99.00](https://dailydealdrop.netlify.app/deals/apple-airpods-5.html): PC deal published 2026-12-04.
+- [Sony 85-Inch BRAVIA 3 4K Google TV (K-85S30) — $848](https://dailydealdrop.netlify.app/deals/sony-bravia-3-85in-4k-tv-k-85s30.html): Gaming deal published 2026-12-05.
+- [Govee Christmas Lights 2, 99ft — $84.99](https://dailydealdrop.netlify.app/deals/govee-christmas-lights-2-99ft.html): Smart Home deal published 2026-12-05.
+- [eufy Solar Wall Light Cam S4 2-Pack — $299.99](https://dailydealdrop.netlify.app/deals/eufy-solar-wall-light-cam-s4-2pack.html): Smart Home deal published 2026-12-05.
+- [KitchenAid Classic 4.5-Qt Mixer — $279.99](https://dailydealdrop.netlify.app/deals/kitchenaid-classic-k45ss-mixer.html): Appliances deal published 2026-12-05.
+- [Microsoft Surface Laptop (2026), 13.8" — $1,099.99](https://dailydealdrop.netlify.app/deals/microsoft-surface-laptop-13-8-2026-snapdragon-x2-elite.html): PC deal published 2026-12-06.
+- [eufy Security S220 SoloCam 3-Cam Pack — $179.99](https://dailydealdrop.netlify.app/deals/eufy-s220-solocam-3-cam-pack.html): Smart Home deal published 2026-12-06.
+- [Microsoft Surface Laptop (2026) 15" — $1,549.99](https://dailydealdrop.netlify.app/deals/microsoft-surface-laptop-15-2026-snapdragon-x2-elite.html): PC deal published 2026-12-06.

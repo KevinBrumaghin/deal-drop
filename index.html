@@ -179,6 +179,9 @@
         line-height: 1.15;
         margin: 0 0 10px;
       }
+      .featured h2 a, .card h3 a { color: inherit; text-decoration: none; }
+      .featured h2 a:hover, .card h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+      .featured h2 a:focus-visible, .card h3 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
       .featured h2 { font-size: clamp(24px, 3.4vw, 32px); }
       .excerpt { color: var(--ink-soft); margin: 0 0 18px; }
       .price-row { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-top: auto; }
@@ -2946,7 +2949,7 @@
           '<article class="featured' + (isExpired(p) ? " is-ended" : "") + '" data-published="' + p.published + '">' +
           '<div class="photo"><img src="' + esc(p.img) + '" alt="' + esc(p.imgAlt) + '" loading="lazy" decoding="async" /></div>' +
           '<div class="body">' + kicker(p) +
-          "<h2>" + esc(p.title) + "</h2>" +
+          '<h2><a href="deals/' + p.id + '.html">' + esc(p.title) + "</a></h2>" +
           '<p class="excerpt">' + esc(p.excerpt) + "</p>" +
           priceBlock(p) + ctaBlock(p) + checkedLine(p) +
           "</div></article>"
@@ -2957,7 +2960,7 @@
           '<article class="card' + (isExpired(p) ? " is-ended" : "") + '" data-published="' + p.published + '">' +
           '<div class="photo"><img src="' + esc(p.img) + '" alt="' + esc(p.imgAlt) + '" loading="lazy" decoding="async" /></div>' +
           '<div class="body">' + kicker(p) +
-          "<h3>" + esc(p.title) + "</h3>" +
+          '<h3><a href="deals/' + p.id + '.html">' + esc(p.title) + "</a></h3>" +
           '<p class="excerpt">' + esc(p.excerpt) + "</p>" +
           priceBlock(p) + ctaBlock(p) + checkedLine(p) +
           "</div></article>"
