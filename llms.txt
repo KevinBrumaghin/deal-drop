@@ -9,6 +9,7 @@
 - [Best Tech Gifts Under $200 (2026)](https://dailydealdrop.netlify.app/best-tech-gifts-under-200.html): Tech gifts under $200 for Christmas 2026 — headphones, smartwatches, phones and smart home, all verified on sale.
 - [Best Headphones to Give as a Gift (2026)](https://dailydealdrop.netlify.app/best-headphones-gift.html): Headphones to give as a gift — over-ear, earbuds and gaming headsets for every listener, all verified on sale.
 - [Best Gifts for Gamers (2026)](https://dailydealdrop.netlify.app/best-gifts-for-gamers.html): Gifts for gamers — headsets, controllers, monitors and gaming laptops, all verified on sale.
+- [Best Apple Gifts (2026)](https://dailydealdrop.netlify.app/best-apple-gifts.html): Apple gifts for Christmas 2026 — AirPods, Apple Watch, iPad, iMac and MacBook, all verified on sale.
 
 ## Notes
 
@@ -105,3 +106,4 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Microsoft Surface Laptop (2026), 13.8" — $1,099.99](https://dailydealdrop.netlify.app/deals/microsoft-surface-laptop-13-8-2026-snapdragon-x2-elite.html): PC deal published 2026-12-06.
 - [eufy Security S220 SoloCam 3-Cam Pack — $179.99](https://dailydealdrop.netlify.app/deals/eufy-s220-solocam-3-cam-pack.html): Smart Home deal published 2026-12-06.
 - [Microsoft Surface Laptop (2026) 15" — $1,549.99](https://dailydealdrop.netlify.app/deals/microsoft-surface-laptop-15-2026-snapdragon-x2-elite.html): PC deal published 2026-12-06.
+- [Our Place Wonder Oven Pro — $274.99](https://dailydealdrop.netlify.app/deals/our-place-wonder-oven-pro.html): Appliances deal published 2026-12-07.
