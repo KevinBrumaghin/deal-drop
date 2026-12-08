@@ -110,4 +110,5 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Apple iPad Pro 11-inch (M5, 256GB) — $999.99](https://dailydealdrop.netlify.app/deals/apple-ipad-pro-11-m5-256gb-space-black.html): PC deal published 2026-12-07.
 - [Apple Magic Mouse (USB-C) — $49.99](https://dailydealdrop.netlify.app/deals/apple-magic-mouse-usb-c.html): PC deal published 2026-12-07.
 - [Our Place Wonder Oven Pro — $274.99](https://dailydealdrop.netlify.app/deals/our-place-wonder-oven-pro.html): Appliances deal published 2026-12-07.
+- [UGREEN Maxidok Thunderbolt 5 Docking Station — $319.99](https://dailydealdrop.netlify.app/deals/ugreen-maxidok-thunderbolt-5-dock.html): PC deal published 2026-12-08.
 - [Amazon Echo Show 21 (newest model) — $349.99](https://dailydealdrop.netlify.app/deals/amazon-echo-show-21.html): Smart Home deal published 2026-12-08.
