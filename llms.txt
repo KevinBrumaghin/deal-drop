@@ -106,4 +106,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Microsoft Surface Laptop (2026), 13.8" — $1,099.99](https://dailydealdrop.netlify.app/deals/microsoft-surface-laptop-13-8-2026-snapdragon-x2-elite.html): PC deal published 2026-12-06.
 - [eufy Security S220 SoloCam 3-Cam Pack — $179.99](https://dailydealdrop.netlify.app/deals/eufy-s220-solocam-3-cam-pack.html): Smart Home deal published 2026-12-06.
 - [Microsoft Surface Laptop (2026) 15" — $1,549.99](https://dailydealdrop.netlify.app/deals/microsoft-surface-laptop-15-2026-snapdragon-x2-elite.html): PC deal published 2026-12-06.
+- [Apple iPad Pro 11-inch (M5, 256GB) — $999.99](https://dailydealdrop.netlify.app/deals/apple-ipad-pro-11-m5-256gb-space-black.html): PC deal published 2026-12-07.
+- [Apple Magic Mouse (USB-C) — $49.99](https://dailydealdrop.netlify.app/deals/apple-magic-mouse-usb-c.html): PC deal published 2026-12-07.
 - [Our Place Wonder Oven Pro — $274.99](https://dailydealdrop.netlify.app/deals/our-place-wonder-oven-pro.html): Appliances deal published 2026-12-07.
+- [Amazon Echo Show 21 (newest model) — $349.99](https://dailydealdrop.netlify.app/deals/amazon-echo-show-21.html): Smart Home deal published 2026-12-08.
