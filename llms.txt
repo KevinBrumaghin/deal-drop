@@ -115,5 +115,6 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Amazon Alexa Tablet 12 Pro — $399.99](https://dailydealdrop.netlify.app/deals/amazon-alexa-tablet-12-pro.html): Smart Home deal published 2026-12-08.
 - [UGREEN Maxidok Thunderbolt 5 Docking Station — $319.99](https://dailydealdrop.netlify.app/deals/ugreen-maxidok-thunderbolt-5-dock.html): PC deal published 2026-12-08.
 - [Amazon Echo Show 21 (newest model) — $349.99](https://dailydealdrop.netlify.app/deals/amazon-echo-show-21.html): Smart Home deal published 2026-12-08.
+- [Anker Prime Power Bank, 26,250mAh 300W — $179.99](https://dailydealdrop.netlify.app/deals/anker-prime-power-bank-300w.html): PC deal published 2026-12-09.
 - [Bose QuietComfort Headphones (Twilight Blue) — $167.00](https://dailydealdrop.netlify.app/deals/bose-quietcomfort-twilight-blue.html): PC deal published 2026-12-09.
 - [AOC C27G4ZH 27" Curved Gaming Monitor — $119.99](https://dailydealdrop.netlify.app/deals/aoc-c27g4zh-27-curved.html): Gaming deal published 2026-12-09.
