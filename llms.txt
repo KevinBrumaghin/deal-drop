@@ -120,6 +120,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Anker Prime Power Bank, 26,250mAh 300W — $179.99](https://dailydealdrop.netlify.app/deals/anker-prime-power-bank-300w.html): PC deal published 2026-12-09.
 - [Bose QuietComfort Headphones (Twilight Blue) — $167.00](https://dailydealdrop.netlify.app/deals/bose-quietcomfort-twilight-blue.html): PC deal published 2026-12-09.
 - [AOC C27G4ZH 27" Curved Gaming Monitor — $119.99](https://dailydealdrop.netlify.app/deals/aoc-c27g4zh-27-curved.html): Gaming deal published 2026-12-09.
+- [Samsung 34" ViewFinity S50GC Ultrawide — $189.99](https://dailydealdrop.netlify.app/deals/samsung-viewfinity-s50gc-34.html): PC deal published 2026-12-10.
 - [Samsung 27" ViewFinity S8 (S80UH) 4K Monitor — $299.99](https://dailydealdrop.netlify.app/deals/samsung-viewfinity-s8-27-4k.html): PC deal published 2026-12-10.
 - [Apple 14-inch MacBook Pro — $2,599.00](https://dailydealdrop.netlify.app/deals/apple-macbook-pro-14-m5-pro-24gb-2tb.html): PC deal published 2026-12-10.
 - [Garmin vívoactive 5 GPS Smartwatch 42mm — $147.53](https://dailydealdrop.netlify.app/deals/garmin-vivoactive-5-42mm-orchid.html): PC deal published 2026-12-10.
