@@ -125,6 +125,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Samsung 27" ViewFinity S8 (S80UH) 4K Monitor — $299.99](https://dailydealdrop.netlify.app/deals/samsung-viewfinity-s8-27-4k.html): PC deal published 2026-12-10.
 - [Apple 14-inch MacBook Pro — $2,599.00](https://dailydealdrop.netlify.app/deals/apple-macbook-pro-14-m5-pro-24gb-2tb.html): PC deal published 2026-12-10.
 - [Garmin vívoactive 5 GPS Smartwatch 42mm — $147.53](https://dailydealdrop.netlify.app/deals/garmin-vivoactive-5-42mm-orchid.html): PC deal published 2026-12-10.
+- [TCL 55" QM7L Mini-LED 4K TV (2026 model) — $697.99](https://dailydealdrop.netlify.app/deals/tcl-qm7l-55-inch.html): Gaming deal published 2026-12-11.
 - [Amazon Kindle Colorsoft 16GB (2024 model) — $169.99](https://dailydealdrop.netlify.app/deals/amazon-kindle-colorsoft-16gb.html): PC deal published 2026-12-11.
 - [Logitech MX Master 4 Ergonomic Wireless — $99.99](https://dailydealdrop.netlify.app/deals/logitech-mx-master-4.html): PC deal published 2026-12-11.
 - [Google Pixel 11 Pro XL — $1,199.00](https://dailydealdrop.netlify.app/deals/google-pixel-11-pro-xl-1tb.html): PC deal published 2026-12-11.
