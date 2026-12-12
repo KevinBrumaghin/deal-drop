@@ -129,3 +129,4 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Amazon Kindle Colorsoft 16GB (2024 model) — $169.99](https://dailydealdrop.netlify.app/deals/amazon-kindle-colorsoft-16gb.html): PC deal published 2026-12-11.
 - [Logitech MX Master 4 Ergonomic Wireless — $99.99](https://dailydealdrop.netlify.app/deals/logitech-mx-master-4.html): PC deal published 2026-12-11.
 - [Google Pixel 11 Pro XL — $1,199.00](https://dailydealdrop.netlify.app/deals/google-pixel-11-pro-xl-1tb.html): PC deal published 2026-12-11.
+- [Breville Smart Oven Air Fryer Pro — $299.95](https://dailydealdrop.netlify.app/deals/breville-smart-oven-air-fryer-pro.html): Appliances deal published 2026-12-12.
