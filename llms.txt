@@ -130,6 +130,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Amazon Kindle Colorsoft 16GB (2024 model) — $169.99](https://dailydealdrop.netlify.app/deals/amazon-kindle-colorsoft-16gb.html): PC deal published 2026-12-11.
 - [Logitech MX Master 4 Ergonomic Wireless — $99.99](https://dailydealdrop.netlify.app/deals/logitech-mx-master-4.html): PC deal published 2026-12-11.
 - [Google Pixel 11 Pro XL — $1,199.00](https://dailydealdrop.netlify.app/deals/google-pixel-11-pro-xl-1tb.html): PC deal published 2026-12-11.
+- [Amazon Echo Show 15, Full HD 15.6-inch — $229.99](https://dailydealdrop.netlify.app/deals/amazon-echo-show-15.html): Smart Home deal published 2026-12-12.
 - [Apple AirPods 5 with Active Noise — $104.00](https://dailydealdrop.netlify.app/deals/apple-airpods-5-wireless-charging-case.html): PC deal published 2026-12-12.
 - [Roku 65" Pro Series QLED Mini-LED TV (120Hz) — $599.99](https://dailydealdrop.netlify.app/deals/roku-65-pro-series-qled-mini-led.html): Gaming deal published 2026-12-12.
 - [Blink Outdoor XR+ 4-Camera System — $99.99](https://dailydealdrop.netlify.app/deals/blink-outdoor-xr-plus-4-camera.html): Smart Home deal published 2026-12-12.
