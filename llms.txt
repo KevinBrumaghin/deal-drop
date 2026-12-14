@@ -142,4 +142,5 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [TCL 55" QM6K Mini-LED 4K TV (144Hz) — $417.99](https://dailydealdrop.netlify.app/deals/tcl-qm6k-55-inch.html): Gaming deal published 2026-12-13.
 - [iRobot Roomba Plus 678X Robot Vacuum & Mop, — $599.99](https://dailydealdrop.netlify.app/deals/irobot-roomba-plus-678x.html): Appliances deal published 2026-12-13.
 - [Apple AirPods Max 2 Wireless Over-Ear — $429.00](https://dailydealdrop.netlify.app/deals/apple-airpods-max-2-silver-red.html): PC deal published 2026-12-13.
+- [Denon Home 350 Wireless Bluetooth Speaker — $449.00](https://dailydealdrop.netlify.app/deals/denon-home-350.html): Smart Home deal published 2026-12-14.
 - [LG 39" Ultragear evo 5K2K OLED Gaming Monitor — $999.00](https://dailydealdrop.netlify.app/deals/lg-ultragear-39gx950b.html): Gaming deal published 2026-12-14.
