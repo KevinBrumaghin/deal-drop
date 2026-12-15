@@ -145,3 +145,4 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Dyson Cyclone V10 Origin Cordless Vacuum — $329.99](https://dailydealdrop.netlify.app/deals/dyson-cyclone-v10-origin.html): Appliances deal published 2026-12-14.
 - [Denon Home 350 Wireless Bluetooth Speaker — $449.00](https://dailydealdrop.netlify.app/deals/denon-home-350.html): Smart Home deal published 2026-12-14.
 - [LG 39" Ultragear evo 5K2K OLED Gaming Monitor — $999.00](https://dailydealdrop.netlify.app/deals/lg-ultragear-39gx950b.html): Gaming deal published 2026-12-14.
+- [Amazon Alexa Photo Frame (all-new, Black) — $114.99](https://dailydealdrop.netlify.app/deals/amazon-alexa-photo-frame.html): Smart Home deal published 2026-12-15.
