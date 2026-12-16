@@ -152,5 +152,6 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Samsung Galaxy Tab S10 FE 128GB WiFi Android — $349.99](https://dailydealdrop.netlify.app/deals/samsung-galaxy-tab-s10-fe.html): PC deal published 2026-12-15.
 - [Thrustmaster T598 Direct Drive Racing Wheel — $322.49](https://dailydealdrop.netlify.app/deals/thrustmaster-t598.html): Gaming deal published 2026-12-15.
 - [Amazon Alexa Photo Frame (all-new, Black) — $114.99](https://dailydealdrop.netlify.app/deals/amazon-alexa-photo-frame.html): Smart Home deal published 2026-12-15.
+- [Garmin Instinct 3 Solar Rugged GPS — $249.99](https://dailydealdrop.netlify.app/deals/garmin-instinct-3-solar.html): PC deal published 2026-12-16.
 - [Bose SoundLink Max Bluetooth Speaker (Black) — $279.00](https://dailydealdrop.netlify.app/deals/bose-soundlink-max.html): Smart Home deal published 2026-12-16.
 - [Sony WF-1000XM6 Noise Cancelling Wireless — $248.00](https://dailydealdrop.netlify.app/deals/sony-wf-1000xm6.html): PC deal published 2026-12-16.
