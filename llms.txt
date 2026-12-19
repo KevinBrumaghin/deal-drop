@@ -165,3 +165,4 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Ring Floodlight Cam Wired Plus (2nd Gen), — $79.99](https://dailydealdrop.netlify.app/deals/ring-floodlight-cam-wired-plus.html): Smart Home deal published 2026-12-18.
 - [Roborock QV 35A Robot Vacuum and Mop (White) — $379.98](https://dailydealdrop.netlify.app/deals/roborock-qv-35a.html): Smart Home deal published 2026-12-18.
 - [Dyson Airwrap i.d. Multi-Styler 6-in-1 — $449.99](https://dailydealdrop.netlify.app/deals/dyson-airwrap-id.html): Appliances deal published 2026-12-18.
+- [Dyson V15 Detect Origin Cordless Vacuum — $589.99](https://dailydealdrop.netlify.app/deals/dyson-v15-detect-origin.html): Appliances deal published 2026-12-19.
