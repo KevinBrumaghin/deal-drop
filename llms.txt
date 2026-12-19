@@ -166,6 +166,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Ring Floodlight Cam Wired Plus (2nd Gen), — $79.99](https://dailydealdrop.netlify.app/deals/ring-floodlight-cam-wired-plus.html): Smart Home deal published 2026-12-18.
 - [Roborock QV 35A Robot Vacuum and Mop (White) — $379.98](https://dailydealdrop.netlify.app/deals/roborock-qv-35a.html): Smart Home deal published 2026-12-18.
 - [Dyson Airwrap i.d. Multi-Styler 6-in-1 — $449.99](https://dailydealdrop.netlify.app/deals/dyson-airwrap-id.html): Appliances deal published 2026-12-18.
+- [De'Longhi La Specialista Arte Evo Espresso — $449.95](https://dailydealdrop.netlify.app/deals/delonghi-la-specialista-arte-evo.html): Appliances deal published 2026-12-19.
 - [iRobot Roomba 105 Vac Robot Vacuum with — $249.00](https://dailydealdrop.netlify.app/deals/irobot-roomba-105-vac.html): Appliances deal published 2026-12-19.
 - [Marshall Milton ANC Wireless On-Ear — $159.99](https://dailydealdrop.netlify.app/deals/marshall-milton-anc.html): PC deal published 2026-12-19.
 - [Dyson V15 Detect Origin Cordless Vacuum — $589.99](https://dailydealdrop.netlify.app/deals/dyson-v15-detect-origin.html): Appliances deal published 2026-12-19.
