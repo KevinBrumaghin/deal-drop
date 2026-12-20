@@ -171,3 +171,4 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [iRobot Roomba 105 Vac Robot Vacuum with — $249.00](https://dailydealdrop.netlify.app/deals/irobot-roomba-105-vac.html): Appliances deal published 2026-12-19.
 - [Marshall Milton ANC Wireless On-Ear — $159.99](https://dailydealdrop.netlify.app/deals/marshall-milton-anc.html): PC deal published 2026-12-19.
 - [Dyson V15 Detect Origin Cordless Vacuum — $589.99](https://dailydealdrop.netlify.app/deals/dyson-v15-detect-origin.html): Appliances deal published 2026-12-19.
+- [eufy E25 Robot Vacuum and Mop for Pet Hair, — $569.99](https://dailydealdrop.netlify.app/deals/eufy-e25-robot-vacuum-mop.html): Smart Home deal published 2026-12-20.
