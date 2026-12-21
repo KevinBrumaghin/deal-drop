@@ -172,6 +172,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [iRobot Roomba 105 Vac Robot Vacuum with — $249.00](https://dailydealdrop.netlify.app/deals/irobot-roomba-105-vac.html): Appliances deal published 2026-12-19.
 - [Marshall Milton ANC Wireless On-Ear — $159.99](https://dailydealdrop.netlify.app/deals/marshall-milton-anc.html): PC deal published 2026-12-19.
 - [Dyson V15 Detect Origin Cordless Vacuum — $589.99](https://dailydealdrop.netlify.app/deals/dyson-v15-detect-origin.html): Appliances deal published 2026-12-19.
+- [Hisense 75" U8 Series ULED Mini-LED 4K TV — $1,197.99](https://dailydealdrop.netlify.app/deals/hisense-75-u8-mini-led.html): Gaming deal published 2026-12-20.
 - [Sony BRAVIA Theater System 6 5.1ch Soundbar — $548.00](https://dailydealdrop.netlify.app/deals/sony-bravia-theater-system-6.html): Smart Home deal published 2026-12-20.
 - [INNOCN 49" OLED Ultrawide Curved Monitor — $699.99](https://dailydealdrop.netlify.app/deals/innocn-49q1r-oled-ultrawide.html): Gaming deal published 2026-12-20.
 - [MSI MAG 274QP QD-OLED X24 27-Inch WQHD — $299.99](https://dailydealdrop.netlify.app/deals/msi-mag-274qp-qd-oled-x24.html): Gaming deal published 2026-12-20.
