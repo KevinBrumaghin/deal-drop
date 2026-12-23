@@ -181,6 +181,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [MSI MPG 322UR QD-OLED X24 32" 4K 240Hz — $919.99](https://dailydealdrop.netlify.app/deals/msi-mpg-322ur-qd-oled-x24.html): PC deal published 2026-12-21.
 - [Shark Navigator 2-in-1 Robot Vacuum & Mop — $289.99](https://dailydealdrop.netlify.app/deals/shark-navigator-2-in-1-robot.html): Appliances deal published 2026-12-21.
 - [INNOCN 40" WQHD 200Hz IPS Ultrawide Monitor — $339.99](https://dailydealdrop.netlify.app/deals/innocn-40c1r-max-ultrawide.html): PC deal published 2026-12-21.
+- [ECOVACS DEEBOT X12 OmniCyclone Robot Vacuum — $748.99](https://dailydealdrop.netlify.app/deals/ecovacs-deebot-x12-omnicyclone.html): Appliances deal published 2026-12-22.
 - [AOC Agon Pro AGP497UCZD 49" QD-OLED Ultrawide — $999.99](https://dailydealdrop.netlify.app/deals/aoc-agon-pro-agp497uczd.html): Gaming deal published 2026-12-22.
 - [Tapo RV50 Pro Omni Robot Vacuum & Mop — $399.98](https://dailydealdrop.netlify.app/deals/tapo-rv50-pro-omni.html): Smart Home deal published 2026-12-22.
 - [Google Pixel 10 (Indigo, 128GB, Unlocked) — $499.00](https://dailydealdrop.netlify.app/deals/google-pixel-10-indigo-128gb.html): PC deal published 2026-12-22.
