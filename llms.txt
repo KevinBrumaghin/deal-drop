@@ -195,3 +195,4 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Samsung 32" ViewFinity S7 4K IPS Monitor — $199.99](https://dailydealdrop.netlify.app/deals/samsung-viewfinity-s7-32-4k.html): PC deal published 2026-12-24.
 - [Ring Floodlight Cam 4K Pro (White, Wired) — $199.99](https://dailydealdrop.netlify.app/deals/ring-floodlight-cam-4k-pro.html): Smart Home deal published 2026-12-24.
 - [Amazon eero Pro 7 Wi-Fi 7 Mesh Router — $399.99](https://dailydealdrop.netlify.app/deals/amazon-eero-pro-7-2pack.html): Smart Home deal published 2026-12-24.
+- [MSI MPG 341CQR QD-OLED X36 34" UWQHD Tandem — $799.99](https://dailydealdrop.netlify.app/deals/msi-mpg-341cqr-qd-oled-x36.html): Gaming deal published 2026-12-25.
