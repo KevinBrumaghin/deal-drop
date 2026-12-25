@@ -190,6 +190,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Dyson V8 Cordless Vacuum — $279.99](https://dailydealdrop.netlify.app/deals/dyson-v8-cordless-vacuum.html): Appliances deal published 2026-12-23.
 - [Ninja Creami 7-in-1 Ice Cream Maker — $169.99](https://dailydealdrop.netlify.app/deals/ninja-creami-nc351-navy.html): Appliances deal published 2026-12-23.
 - [De'Longhi Magnifica Evo Espresso Machine — $549.00](https://dailydealdrop.netlify.app/deals/delonghi-magnifica-evo.html): Appliances deal published 2026-12-23.
+- [ECOVACS DEEBOT X9S PRO Omni Robot Vacuum and — $451.45 after coupon](https://dailydealdrop.netlify.app/deals/ecovacs-deebot-x9s-pro-omni.html): Appliances deal published 2026-12-24.
 - [Ring Spotlight Cam 2K (Battery, White) — $89.99](https://dailydealdrop.netlify.app/deals/ring-spotlight-cam-2k-battery.html): Smart Home deal published 2026-12-24.
 - [Samsung 32" ViewFinity S7 4K IPS Monitor — $199.99](https://dailydealdrop.netlify.app/deals/samsung-viewfinity-s7-32-4k.html): PC deal published 2026-12-24.
 - [Ring Floodlight Cam 4K Pro (White, Wired) — $199.99](https://dailydealdrop.netlify.app/deals/ring-floodlight-cam-4k-pro.html): Smart Home deal published 2026-12-24.
