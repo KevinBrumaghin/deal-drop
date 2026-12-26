@@ -199,3 +199,4 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [TCL 65" F7D Series QLED 4K UHD HDR Smart — $399.99](https://dailydealdrop.netlify.app/deals/tcl-65-f7d-qled-fire-tv.html): Smart Home deal published 2026-12-25.
 - [KitchenAid KF2 Fully Automatic Espresso — $575.99](https://dailydealdrop.netlify.app/deals/kitchenaid-kf2-espresso-machine.html): Appliances deal published 2026-12-25.
 - [MSI MPG 341CQR QD-OLED X36 34" UWQHD Tandem — $799.99](https://dailydealdrop.netlify.app/deals/msi-mpg-341cqr-qd-oled-x36.html): Gaming deal published 2026-12-25.
+- [iRobot Roomba Plus 515X Combo + Heated — $429.99](https://dailydealdrop.netlify.app/deals/roomba-plus-515x-combo.html): Appliances deal published 2026-12-26.
