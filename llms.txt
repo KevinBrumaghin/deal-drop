@@ -200,6 +200,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [KitchenAid KF2 Fully Automatic Espresso — $575.99](https://dailydealdrop.netlify.app/deals/kitchenaid-kf2-espresso-machine.html): Appliances deal published 2026-12-25.
 - [MSI MPG 341CQR QD-OLED X36 34" UWQHD Tandem — $799.99](https://dailydealdrop.netlify.app/deals/msi-mpg-341cqr-qd-oled-x36.html): Gaming deal published 2026-12-25.
 - [iRobot Roomba Plus 515X Combo + Heated — $429.99](https://dailydealdrop.netlify.app/deals/roomba-plus-515x-combo.html): Appliances deal published 2026-12-26.
+- [Roku 65" Pro Series OLED 4K 120Hz Smart TV — $799.99](https://dailydealdrop.netlify.app/deals/roku-65-pro-series-oled.html): Gaming deal published 2026-12-27.
 - [LG gram 14" Light Laptop — $1,249.99](https://dailydealdrop.netlify.app/deals/lg-gram-14-ultra5-32gb.html): PC deal published 2026-12-27.
 - [Ninja Luxe Café Premier 3-in-1 Espresso — $499.95](https://dailydealdrop.netlify.app/deals/ninja-luxe-cafe-premier-es601.html): Appliances deal published 2026-12-27.
 - [INNOCN 45C1R 45" 5120×1440 Curved Ultrawide — $499.99](https://dailydealdrop.netlify.app/deals/innocn-45c1r-ultrawide.html): Gaming deal published 2026-12-27.
