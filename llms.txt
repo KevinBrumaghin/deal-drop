@@ -210,6 +210,7 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [KitchenAid Artisan Series 5 Quart Tilt-Head — $349.99](https://dailydealdrop.netlify.app/deals/kitchenaid-artisan-5qt-cardamom.html): Appliances deal published 2026-12-29.
 - [eufy Omni C28 Robot Vacuum and Mop — $449.99](https://dailydealdrop.netlify.app/deals/eufy-omni-c28-robot-vacuum.html): Smart Home deal published 2026-12-29.
 - [Acer Predator 34in WQHD 3440x1440 OLED 240Hz — $659.99](https://dailydealdrop.netlify.app/deals/acer-predator-x34-oled-240hz.html): Gaming deal published 2026-12-29.
+- [Samsung 34" ViewFinity S65TC Ultrawide — $407.12](https://dailydealdrop.netlify.app/deals/samsung-viewfinity-s65tc-34-ultrawide.html): PC deal published 2026-12-30.
 - [LG UltraGear 27G640A-B 27" QHD 300Hz IPS — $249.99](https://dailydealdrop.netlify.app/deals/lg-ultragear-27g640a-b-qhd-300hz.html): Gaming deal published 2026-12-30.
 - [AOC Agon Pro AG346UCD 34" QD-OLED Ultrawide — $588.70](https://dailydealdrop.netlify.app/deals/aoc-agon-pro-ag346ucd-qd-oled.html): Gaming deal published 2026-12-30.
 - [LG 32GX870A-B 32" UltraGear OLED 4K 240Hz — $845.00](https://dailydealdrop.netlify.app/deals/lg-32gx870a-b-ultragear-oled-4k.html): Gaming deal published 2026-12-30.
