@@ -219,3 +219,4 @@ Every deal Deal Drop has published has its own page under /deals/, with the veri
 - [Amazon Ember 55" Mini-LED Series Fire TV — $499.99](https://dailydealdrop.netlify.app/deals/amazon-ember-55-mini-led-fire-tv.html): Smart Home deal published 2026-12-31.
 - [Ninja Foodi Smart 6-in-1 Indoor Grill & Air — $199.99](https://dailydealdrop.netlify.app/deals/ninja-foodi-smart-fg551-indoor-grill.html): Appliances deal published 2026-12-31.
 - [Sonos Era 300 Wireless Smart Speaker with — $399.00](https://dailydealdrop.netlify.app/deals/sonos-era-300-dolby-atmos.html): Smart Home deal published 2026-12-31.
+- [AMD Ryzen 7 7800X3D 8-Core, 16-Thread — $329.56](https://dailydealdrop.netlify.app/deals/amd-ryzen-7-7800x3d.html): PC deal published 2027-01-01.
